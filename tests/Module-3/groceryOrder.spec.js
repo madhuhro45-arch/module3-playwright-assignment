@@ -47,7 +47,7 @@ test('Place an order for Broccoli and verify the confirmation message', async ({
     await termsCheckbox.check();
     //await page.screenshot({ path: 'screenshots/task_1 passing run after the fix .png' });
     await expect(termsCheckbox).toBeChecked();
-    await page.screenshot({ path: 'screenshots/task_1 passing run after the fix  final validation.png' });
+    //await page.screenshot({ path: 'screenshots/task_1 passing run after the fix  final validation.png' });
 
   
 
@@ -66,6 +66,6 @@ test('Place an order for Broccoli and verify the confirmation message', async ({
     const message = (await confirmation.innerText()).replace(/\s+/g, ' ').trim();
     console.log('Confirmation message:', message);
 
-   // await page.screenshot({ path: 'screenshots/task_1-order-confirmation.png' });
+    await page.screenshot({ path: 'screenshots/task_1-order-confirmation.png' });
   });
 });
